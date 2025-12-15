@@ -1,6 +1,7 @@
 const input = document.querySelector("input");
 const btn = document.querySelector("button");
 
+
 async function getWeather(city) {
     let citydisplay = document.querySelector(".city");  // h3 for city
     let condition = document.querySelector(".condition");  // p for condituon
@@ -45,9 +46,11 @@ async function getWeather(city) {
 btn.addEventListener("click", () => {
 
     let cityName = input.value.trim();
+    let weatherInfo = document.querySelector(".weather-info");
 
     if (cityName === "") {
-        alert("Please entr any city");
+        alert("Please enter any city");
+        weatherInfo.style.display = "none";
     }
 
     else {
